@@ -1,0 +1,141 @@
+/* Estilo para o título principal 
+Metodologia: Mobile-First 
+
+- Estilos base para CELULARES (Vieport pequeno) 
+- Telas maiores recebem ajustes via Media Queries 
+- Garantir boas experencias em todos os dispositivos
+Estrutura do CSS:
+estilos globais (body, fontes)
+estilos do header (cabeçario)
+estilos do main (conteudo principal)
+estilos dos elementos (img, p, buttons)
+estilos do footer(rodape)
+media queries para desktop (ao final do arquivo)
+*/ 
+
+/* Estilos globais (Base Mobile) */
+
+/*Reset basico de estilos e ajuste do box model para toda a pagina*/
+
+*{
+   margin: 0; /* Remove margens padrão */
+   padding: 0; /* Remove preenchimento padrão */ 
+   box-sizing: border-box; /* Inclui bordas e preenchimento no tamanho total dos elementos */          
+
+
+}
+
+
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fonte moderna e legível */
+    
+    background-color: #ffffff3a; /* Cor de fundo vibrante para destaque */
+    margin: 20px; /* Remove margens padrão */
+    padding: 5px; /* Espaçamento interno para conforto visual */
+    text-align: center; /* Centraliza o texto */
+    
+
+    
+}
+
+header {
+
+    background-color: #ddddddb7;
+    color: rgba(145, 41, 41, 0.76); /* Cor do texto para contraste */
+    padding: 30px 15px; /* Espaçamento interno para conforto visual */
+    border-radius: 40px; /* Bordas arredondadas para um visual mais suave */
+    margin-bottom: 35px; /* Espaço abaixo do header */  
+    border: 2px solid orangered; /* Borda para destacar o header */
+    box-shadow: rgba(207, 83, 11, 0.74) 0px 4px 8px; /* Sombra para dar profundidade */
+    
+
+}
+
+h1 {
+    font-size: 1.8rem; /* Tamanho grande para destaque (1.8rem = 28.8px) */
+    margin: 5px 0; /* Remove margens padrão */
+    font-weight: 700; /* Negrito para destaque */   
+    color: orangered; /* Cor vibrante para o título */
+    
+}
+/* Estilos para o conteúdo principal (main) */
+main {
+        padding: 40px 15px; /* Espaçamento interno para conforto visual */
+        border-radius: 40px; /* Bordas arredondadas para um visual mais suave */
+
+
+    }
+    /* Estilos dos elementos */
+
+
+/* Estilos para imagens dentro do conteúdo principal */
+    img {
+        width: 100%; /* A imagem ocupa toda a largura do contêiner */;
+        max-width: 300px; /* Limita a largura máxima da imagem para evitar que fique muito grande em telas maiores */
+        height: auto; /* Mantém a proporção da imagem */
+        margin-bottom: 40px; /* Espaço abaixo da imagem */
+        border-radius: 40px; /* Bordas arredondadas para um visual mais suave */
+        border: 1px solid orangered ; /*Borda para arredondar a imagem */
+        box-shadow: rgba(207, 83, 11, 0.74) 0px 4px 8px; /* Sombra para dar profundidade */ 
+    }
+    /* Estilo dos paragrafos */
+    p {
+        font-size: 1rem; /* Tamanho do texto para legibilidade */
+        line-height: 1.5; /* Espaçamento entre linhas para conforto visual */
+        margin-bottom: 30px; /* Espaço abaixo do parágrafo */
+        color: rgba(145, 41, 41, 0.76); /* Cor do texto para contraste */
+        }
+
+    /* Estilo do botão */
+    .button {
+        display: block; /* Exibe o link como um bloco para facilitar o clique */
+        display: inline-block; /* Permite definir largura e altura */
+        padding: 15px 25px; /* Espaçamento interno para conforto visual */
+        background-color: orangered; /* Cor de fundo vibrante para destaque */
+        color: white; /* Cor do texto */
+        text-decoration: none; /* Remove sublinhado do link */
+        border-radius: 30px; /* Bordas arredondadas para um visual mais suave */
+        font-weight: 600; /* Negrito para destaque */
+        box-shadow: rgba(207, 83, 11, 0.74) 0px 4px 8px; /* Sombra para dar profundidade */
+        transition: background-color 0.5s ease; /* Transição suave para mudança de cor de fundo */
+        
+    }
+
+    footer {
+        background-color: #ddddddb7; /* Cor de fundo para o rodapé */
+        color: rgba(145, 41, 41, 0.76); /* Cor do texto para contraste */
+        font-weight: 700; /* Negrito para destaque */
+        padding: 15px 15px; /* Espaçamento interno para conforto visual */
+        border-radius: 40px; /* Bordas arredondadas para um visual mais suave */
+        margin-top: 5px; /* Espaço acima do rodapé */
+        border: 1.5px solid orangered; /* Borda para destacar o rodapé */
+        box-shadow: rgba(207, 83, 11, 0.74) 0px 4px 8px; /* Sombra para dar profundidade */
+        bottom: 0; /* Posiciona o rodapé na parte inferior da página */ 
+    }
+
+    /* Media Queries: Telas maiores (Desktop)  */
+
+    @media (min-width: 768px) {}
+        h1{
+        font-size: 2.5rem; /* Aumenta o tamanho do título para telas maiores (2.5rem = 40px) */ 
+
+        }
+        p{
+          font-size: 1.2rem; /* Aumenta o tamanho do texto para telas maiores (1.2rem = 19.2px) */
+        max-width: 600px; /* Limita a largura do parágrafo para melhorar a legibilidade em telas maiores */
+        margin: 0 auto 30px; /* Centraliza o título e adiciona espaço abaixo */
+
+        }
+        .button {
+        display: inline-block; /* Permite definir largura e altura */
+        padding: 20px 30px; /* Aumenta o espaçamento interno para telas maiores */
+
+        footer{
+            position: fixed; /* Fixa o rodapé na parte inferior da tela */
+            bottom: 0; /* Posiciona o rodapé na parte inferior */
+        }
+    
+    
+    
+    }
+    
