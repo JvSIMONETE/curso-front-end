@@ -1,0 +1,78 @@
+/* 
+
+Aula 04 - Estilização do Formulário 
+Topicos principais:
+1. Estilização de inputs, select e textarea
+2. layout flexbox para grupos de formulários
+3. botões interativos com hover
+4.backgrounds em gradiente (desktop)
+5. Sombras de profundidade
+*/
+
+/* Estilos globais */
+ 
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'inter', sans-serif;
+    background-color: #36d8cbc7;
+    padding: 20px;
+    /* 
+     Flexbox para centralizar o conteúdo da página, garantindo que o formulário fique no centro da tela, tanto horizontalmente quanto verticalmente.
+     Justify-content: center; alinha os itens horizontalmente ao centro.
+     Align-items: center; alinha os itens verticalmente ao centro.
+     Min-height: 100vh; garante que o corpo tenha pelo menos a altura total da janela de visualização, permitindo que o conteúdo seja centralizado mesmo em telas maiores.
+    */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+}
+
+/* Wrapper Estilos para o formulário */
+.form-wrapper {
+    background-color: #5781b946;
+    padding: 25px;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px rgba(182, 9, 235, 0.527);
+    width: 100%;
+    max-width: 450px;
+  
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #a500cec0;
+    font-size: 1.4rem;
+}
+
+.form-group {
+    /* Organizando label sobre input */
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+
+}
+
+label {
+    margin-bottom: 5px;
+    color: #a500cec0;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    padding: 12px;
+    border: 1px solid #a739d3;
+    border-radius: 15px;
+    font-size: 1rem;
+    
+}

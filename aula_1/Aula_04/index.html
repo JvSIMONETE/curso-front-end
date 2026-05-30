@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <!-- Aula 04 - FORMULÁRIOS DE INSCRIÇÃO 
+     Objetivo: Criar um formulário responsível e bem estruturado usando HTML semnântico
+    
+    -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 04 - Formulário de Inscrição</title>
+    <link rel="stylesheet" href="./css/style.css">
+
+
+</head>
+
+<body>
+   <!-- Wrapper do Formulário -->
+    <!-- Div Container que centraliza e estiliza o formulário -->
+     <div class="form-wrapper">
+        <!-- Formulário principal -->
+         <!-- Tag Semântica <form> Indica que é um formulário 
+            Atributos utilizados:
+           - Method: Define o método de envio dos dados (GET ou POST)
+           - Action: Especifica a URL para onde os dados do formulário serão enviados
+            -->
+
+        <form class="event-form">
+
+        <!-- Titulo do Formluário -->
+        
+        <h2> Inscrição Tech Summit</h2>
+
+        <!-- Grupo de campos do formulário -->
+         <!-- Cada imput é envolvido em uma Div (form-group) para melhor organização -->
+        <div class="form-group">  
+             <!--LABEK (RÓTULO)  -->
+             <!-- Importante para acessibilidade e atributo (for) conectar ao id do imput
+              Quando o Usuário clica no Label, o imput reconhece -->
+            <label for="nome">Nome completo:</label>
+            <!-- Input (TYPE TEXT) do tipo texto 
+                -Id : Identificando unico para o campo, usado para conectar com o label e para manipulação via JavaScript
+                -Placeholder (Aparece dentro da caixa de texto para identificação/Sugestão)
+                -required: campo obrigatório, o formulário não pode ser enviado sem preencher esse campo
+
+                -->
+            <input type="text" id="nome" placeholder="Escreva seu nome!" required >
+
+
+        </div> 
+        <!-- Grupo de email -->
+        <div class="form-group">
+            <label for="email">Email completo:</label>
+            <input type="email" id="email" placeholder="seuemail@email.com" required>
+        </div>
+
+        <!-- Grupo 3 SELECT (SELEÇÃO) -->
+        <div class="form-group">
+            <!-- Permite que o usuario escolha uma opção da lista pré-definida -->
+            <label for="area">Área de interesse:</label>
+            <select id="area" required>
+                <!-- Opções de Dropdown
+                     -Value: valor enviado no formulário (Não é o que é exibido) -->
+                <option value="" selected disabled>Selecione uma opção</option>
+                <option value="Front-end">Front-end</option>
+                <option value="Back-end">Back-end</option>
+                <option value="UI/UX Design">UI/UX Design</option>
+            </select>
+            
+
+
+        </div>
+        <!-- Grupo de textarea -->
+        <div class="form-group">
+            <!-- Campo de texto multilinha -->
+            <label for="msg">Por que quer participar:</label>
+            <!-- Textarea: Permite entrada de texto multilinha
+                 Rows: define altura da linha e Cols: define largura da linha -->
+            <textarea id="msg" placeholder="" rows="2" ></textarea>
+
+        </div>
+        <!-- Botão de envio -->
+        <button type="submit"> Enviar Inscrição</button>  
+
+
+        </form>
+
+     
+
+    
+</body>
+</html>

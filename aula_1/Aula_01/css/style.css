@@ -71,7 +71,7 @@ main {
 /* Estilos para imagens dentro do conteúdo principal */
     img {
         width: 100%; /* A imagem ocupa toda a largura do contêiner */;
-        max-width: 300px; /* Limita a largura máxima da imagem para evitar que fique muito grande em telas maiores */
+        max-width: 600px; /* Limita a largura máxima da imagem para evitar que fique muito grande em telas maiores */
         height: auto; /* Mantém a proporção da imagem */
         margin-bottom: 40px; /* Espaço abaixo da imagem */
         border-radius: 40px; /* Bordas arredondadas para um visual mais suave */
