@@ -1,0 +1,60 @@
+/* 
+Aula 05 - CSS PARA LAYOUT DE NOTÍCIAS
+
+TÓPICOS PRINCIPAIS: 
+-Header com logo e navegação
+-Flexbox para o layout principal
+-Content e sidebar com proporção flex
+-Footer
+-Responsivel em 992px para desktop
+*/
+
+/* Estrutura Global */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #000442d2;
+    
+}
+
+.main-header {
+    text-align: center;
+    color: #b8c44f;
+    padding: 18px;
+    background-color: #01075ed2;
+}
+
+.logo {
+    font-size: 2.0rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    
+}
+nav ul {
+    list-style: none;
+    justify-content: center;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+}
+
+nav a {
+color: aqua;
+text-decoration: none;
+font-size: 1.1rem;
+
+
+}
+
+.post img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
