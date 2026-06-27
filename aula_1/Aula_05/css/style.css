@@ -15,12 +15,16 @@ TÓPICOS PRINCIPAIS:
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+
 }
 
 body{
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     line-height: 1.6;
     background-color: #000442d2;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
     
 }
 
@@ -28,7 +32,8 @@ body{
     text-align: center;
     color: #b8c44f;
     padding: 18px;
-    background-color: #01075ed2;
+    background-color: #01075eb9;
+
 }
 
 .logo {
@@ -37,12 +42,14 @@ body{
     margin-bottom: 10px;
     
 }
+
 nav ul {
     list-style: none;
     justify-content: center;
     display: flex;
     gap: 20px;
     padding: 0;
+
 }
 
 nav a {
@@ -50,11 +57,135 @@ color: aqua;
 text-decoration: none;
 font-size: 1.1rem;
 
+}
+
+nav a:hover {
+    color: #b8c44f;
+    text-decoration: underline;
+    transition: all 0.5s ease;
 
 }
+
+.layout-wrapper {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 20px;
+
+}
+    
+
+
 
 .post img {
     width: 100%;
     height: auto;
     margin-bottom: 10px;
+    border-radius: 5px;
 }
+
+.content, .sidebar {
+    background-color: #1d5a695e;
+    padding: 15px;
+    border-radius: 20px;
+    box-shadow: 0 2px 5px rgba(10, 240, 202, 0.616);
+
+}
+
+
+.main-footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #01075e7a;
+    color: #b8c44f;
+    font-size: 1.2rem;
+    width: 100%;
+    bottom: 0;
+    position: fixed;
+
+}
+
+.post {
+    margin-bottom: 20px;
+    color: aqua;
+    font-size: 1.3rem;
+    text-align: center;
+    font-weight: bold;
+
+}
+
+
+.sidebar-list {
+    flex: auto;
+    padding: 30px;
+    color: #b8c44f;
+    font-size: 1.7rem;
+    max-width: 100%;
+    text-align: center;
+    
+
+}
+
+.sidebar ul li a{
+  color: #ffff;
+  font-size: 1.2rem;
+
+}
+
+.sidebar li {
+    padding: 5px 0;
+    margin-bottom: 10px;
+}
+
+.sidebar ul li a:hover {
+    color: #b8c44f;
+    text-decoration: underline;
+    transition: all 0.5s ease;
+
+}
+.sidebar, h3 {
+    text-align: center;
+    color: aqua;
+    margin-bottom: 1px;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+
+
+@media (min-width: 992px) {
+    .main-header {
+        display: flex;
+        justify-content: space-between;
+        padding: 20px 40px;
+        text-align: left;
+
+    }
+    .layout-wrapper {
+
+        flex-direction: row;
+        margin: 40px auto;
+        max-width: 1100px;
+    }
+    /* Content ocupa 75% do espaço com (flex 3) */
+
+    .content {
+        /* Flex 3 
+        Se Sidebar é 1, o content será 3x maior.
+        Proporção automatica de 3 para 1=75%:25% */
+        flex: 3;
+    }
+
+    .sidebar {
+        flex: 1;
+    }
+}
+
+@media (max-width: 1440px) {
+    
+        
+    }
+    .main-footer {
+        position: static;
+
+    }
