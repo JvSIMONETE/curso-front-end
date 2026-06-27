@@ -1,0 +1,158 @@
+/* Aula 06 - Galeria Responsável
+
+Topicos principais 
+- Grid responsivel com flexbox
+- Overlay com posição absoluta
+- Object-fit para imagens
+- Animações para desktop
+- Multiplas media querias 
+
+Estilos globais
+*/
+
+* 
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #080707d7;
+    color: #f7f7f7;
+    line-height: 1.6;
+    padding: 25px 10px;
+}
+/* TITULO DA GALERIA */
+
+h1 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    margin-top: 15px;
+}
+
+/* Grid da galeria */
+
+.grid {
+    /* Flexbox: criar um grid com flex-wrap
+    Este é um padrão para criar grids responsíveis sem CSS GRID */
+    display: flex;
+    /* Quebra a linha quando os itens não cabem */
+    flex-wrap: wrap;     
+    gap: 15px;
+    justify-content: center;
+}
+
+/* Itens da galeria */
+
+.item {
+    /* Position: relative 
+    cria um contexto de posicionamento para o overlay ser
+    posicionado em relação a este elemento e não a viewport */
+    position: relative;
+    width: 100%;
+    height: 500px;
+    /* Garantem que as imagens não saem para fora da borda
+    o que faz uma imagem não comer a outra */
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 4px 8px rgba(184, 184, 184, 0.623);
+    transition: transform 0.5s ease-in-out;
+}
+
+.item img {
+    width: 100%;
+    height: 100%;
+    /* Object-fit faz a imagem preencher espaço sem distorcer,
+    se necessário, corta a imagem nas laterais*/
+    object-fit: cover;
+}
+
+/* Overlay (camada de texto sobre a imagem) */
+
+.overlay {
+  /* Position absolute 
+  posicionar o overlay sobre a imagem ( no topo da pilha de elementos)
+  a posição é relativa ao .item ( que tem position: relative)
+ */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: end;
+    font-weight: bold;
+    background-color: rgba(78, 78, 78, 0.25)
+
+}
+
+.overlay p  {
+    color: rgb(243, 198, 139);
+    padding: 10px;
+    background-color: rgba(184, 184, 184, 0.35);
+    border-radius: 50px;
+    
+}
+/* Media querry : Tablet (600px+) */
+
+@media (min-width: 600px) {
+    /* Calc(50% -15px) 
+    -50% da largura do grid(pai dos itens) 
+    -menos 15px (metade do gap de 30px) para não exceder a largura
+    -Resultado= 2 colunas com espaço entre elas
+    
+    */
+    .item{
+    width: calc(50% - 15px);
+
+    }
+}
+
+@media (min-width:1024px) {
+    body{
+        padding: 50px;
+
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    .item{
+        width: calc(33.333% - 15px);
+        height: auto;
+
+    }
+
+    .item img {
+        /* Define transição em 0,5s para a propriedade transform */
+
+        transition: transform 0.7s ease;
+    }
+
+     /* Efeito na imagem : zoom 10% */
+    .item:hover img{
+        /* Scale 1.1 aumenta 10% */
+        transform: scale(1.1);
+
+    }
+
+    .overlay {
+        /* opacidade deixa invisivel */
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        /* fundo mais escuro para maior sensação no hover */
+        background: rgba(184, 184, 184, 0.45);
+    }
+      
+    /* overlay aparece por conta do hover: passando o mouse em cima */
+    .item:hover .overlay{
+        /* opacidade 1, completamente visivel */
+        opacity: 1;
+
+    }
+
+}
